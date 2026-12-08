@@ -16,7 +16,7 @@ foreach starter( $startingList )
         echo "$newName"
         mv $file $newName
       else
-        echo "$newName already ehere"
+        echo "$newName already there"
       endif
     end
   end
